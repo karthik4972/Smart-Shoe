@@ -1,4 +1,4 @@
-# StrideAssist - An Intelligent Shoe for the Visually Impaired
+#  An Intelligent Shoe for the Visually Impaired
 
 # 2nd Ranked among projects of all vit-ap students of 2022 batch
 
